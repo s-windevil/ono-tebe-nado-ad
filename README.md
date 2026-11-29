@@ -24,4 +24,4 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone [https://github.com/your-username/ono-tebe-nado.git](https://github.com/your-username/ono-tebe-nado.git)
+   git clone https://github.com/s-windevil/ono-tebe-nado-ad.git
